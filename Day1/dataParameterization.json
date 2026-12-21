@@ -1,0 +1,14 @@
+{
+    "username":"Demosalesmanager",
+    "password":"crmsfa",
+    "companyname":"testleaf",
+    "firstname":"test",
+    "lastname":"leaf",
+    "leaddirect":"LEAD_DIRECTMAIL",
+    "marketcampaign":"DEMO_MKTG_CAMP",
+    "industry":"IND_GEN_SERVICES",
+    "currency":"INR",
+    "Country":"IND",
+    "State":"IN-TN"
+
+}
